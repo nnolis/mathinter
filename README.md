@@ -1,2 +1,0 @@
-# mathinter
-trial
